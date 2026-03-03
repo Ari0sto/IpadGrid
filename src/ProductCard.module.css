@@ -1,0 +1,149 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  border-radius: 8px;
+  padding: 20px;
+  position: relative;
+  transition: box-shadow 0.3s ease;
+  border: 1px solid #dddddd;
+  border-radius: 12px;
+}
+
+.card:hover {
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+  border-color: #f0f0f0;
+}
+
+.imageBlock {
+  position: relative;
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+.image {
+  max-width: 100%;
+  height: 200px;
+  object-fit: contain;
+}
+
+.infoBlock {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.productName {
+  margin-bottom: 15px;
+  min-height: 48px; 
+}
+
+.titleLink {
+  color: #333;
+  text-decoration: none;
+  font-size: 15px;
+  line-height: 1.4;
+  font-weight: 500;
+}
+
+.titleLink:hover {
+  color: #ffcc00;
+  text-decoration: underline;
+}
+
+.priceActionsWrapper {
+  margin-top: auto;
+  margin-bottom: 20px;
+}
+
+.priceBox {
+  margin-bottom: 15px;
+}
+
+.priceBox {
+  margin-bottom: 15px;
+  display: flex;
+  align-items: baseline; /* Выравнивает разный по размеру текст по нижней базовой линии */
+  gap: 5px;              /* Небольшой пробел между цифрой и "грн" */
+}
+
+.priceValue {
+  font-size: 26px;       /* Крупный размер для цифр */
+  font-weight: 700;      /* Жирное начертание */
+  color: #111;           /* Почти черный цвет */
+}
+
+.currency {
+  font-size: 15px;       /* Мелкий шрифт для валюты */
+  font-weight: 600;      /* Обычное начертание */
+  color: #111;
+}
+
+.actions {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+}
+
+/* Стилизация кнопок */
+.btnCart {
+  background-color: #ffcc00;
+  color: #000;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btnCart:hover:not(:disabled) {
+  background-color: #e6b800;
+}
+
+.btnCredit {
+  background-color: #fff;
+  color: #000;
+  border: 1px solid #ffcc00;
+  padding: 10px 15px;
+  border-radius: 50px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+  flex: 1;                      
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.btnCredit:hover:not(:disabled) {
+  background-color: #fffbf0;
+}
+
+/* Дополнительная информация внизу */
+.extraInfo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  padding-top: 15px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.inStock {
+  color: #00a046;
+}
+
+.outOfStock {
+  color: #999;
+}
+
+.code {
+  color: #999;
+}
